@@ -1,0 +1,219 @@
+{
+  "format": 1,
+  "revisionFormat": 2,
+  "entries": {
+    "topology/peer-seq": {
+      "key": "topology/peer-seq",
+      "value": {
+        "format": 1,
+        "next": 3
+      },
+      "version": 3,
+      "updatedAt": 1790718520513,
+      "updatedBy": {
+        "id": "session:01a0ef24-0813-70ba-b797-29479bde3782",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ef24-0813-70ba-b797-29479bde3782"
+      }
+    },
+    "sessions/01a0ee50-e4fd-74da-85ec-17212bb7b530": {
+      "key": "sessions/01a0ee50-e4fd-74da-85ec-17212bb7b530",
+      "value": {
+        "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "name": "NZU-1",
+        "label": "NZU-1",
+        "kind": "peer",
+        "status": "running",
+        "runner": "pi",
+        "transport": "host",
+        "cwd": "/home/aojlinuxdev/nzube",
+        "sessionId": "01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "model": "opencode-go/glm-5.3-flash",
+        "thinking": "high",
+        "startedAt": 1790704683308,
+        "updatedAt": 1790704798360,
+        "pendingMessages": false,
+        "local": false
+      },
+      "version": 80,
+      "updatedAt": 1790704798361,
+      "updatedBy": {
+        "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ee50-e4fd-74da-85ec-17212bb7b530"
+      }
+    },
+    "topology/participants/a61b1bf7a1345b8572ed5f7f8e5dc68f6aba5b18d504339d463394f51a6836ed": {
+      "key": "topology/participants/a61b1bf7a1345b8572ed5f7f8e5dc68f6aba5b18d504339d463394f51a6836ed",
+      "value": {
+        "format": 1,
+        "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "kind": "root",
+        "rootId": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "ownerHostId": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "ownerIdentityId": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "name": "main",
+        "status": "running",
+        "runner": "pi",
+        "transport": "host",
+        "capabilities": [
+          "steer",
+          "followUp",
+          "fabric"
+        ],
+        "cwd": "/home/aojlinuxdev/nzube",
+        "sessionId": "01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "model": "opencode-go/glm-5.3-flash",
+        "thinking": "high",
+        "startedAt": 1790704683308,
+        "updatedAt": 1790704798360,
+        "pendingMessages": false,
+        "controlProtocol": "v1",
+        "label": "NZU-1"
+      },
+      "version": 81,
+      "updatedAt": 1790704798363,
+      "updatedBy": {
+        "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ee50-e4fd-74da-85ec-17212bb7b530"
+      }
+    },
+    "topology/hosts/a61b1bf7a1345b8572ed5f7f8e5dc68f6aba5b18d504339d463394f51a6836ed": {
+      "key": "topology/hosts/a61b1bf7a1345b8572ed5f7f8e5dc68f6aba5b18d504339d463394f51a6836ed",
+      "value": {
+        "format": 1,
+        "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "rootId": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "identity": {
+          "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+          "name": "main",
+          "kind": "main",
+          "sessionId": "01a0ee50-e4fd-74da-85ec-17212bb7b530"
+        },
+        "startedAt": 1790704683308,
+        "updatedAt": 1790704798363,
+        "expiresAt": 1790704813363
+      },
+      "version": 82,
+      "updatedAt": 1790704798364,
+      "updatedBy": {
+        "id": "session:01a0ee50-e4fd-74da-85ec-17212bb7b530",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ee50-e4fd-74da-85ec-17212bb7b530"
+      }
+    },
+    "sessions/01a0ee51-f16f-766a-8277-5768ae6c8b00": {
+      "key": "sessions/01a0ee51-f16f-766a-8277-5768ae6c8b00",
+      "value": {
+        "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "name": "NZU-2",
+        "label": "NZU-2",
+        "kind": "peer",
+        "status": "running",
+        "runner": "pi",
+        "transport": "host",
+        "cwd": "/home/aojlinuxdev/nzube",
+        "sessionId": "01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "model": "opencode-go/glm-5.3-flash",
+        "thinking": "high",
+        "startedAt": 1790704758879,
+        "updatedAt": 1790704798913,
+        "pendingMessages": false,
+        "local": false
+      },
+      "version": 200,
+      "updatedAt": 1790704798914,
+      "updatedBy": {
+        "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ee51-f16f-766a-8277-5768ae6c8b00"
+      }
+    },
+    "topology/participants/8f1444ea2338964aa13e32dcfd67e9e13a9ed2080cf875514b9d887924f6753f": {
+      "key": "topology/participants/8f1444ea2338964aa13e32dcfd67e9e13a9ed2080cf875514b9d887924f6753f",
+      "value": {
+        "format": 1,
+        "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "kind": "root",
+        "rootId": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "ownerHostId": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "ownerIdentityId": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "name": "main",
+        "status": "running",
+        "runner": "pi",
+        "transport": "host",
+        "capabilities": [
+          "steer",
+          "followUp",
+          "fabric"
+        ],
+        "cwd": "/home/aojlinuxdev/nzube",
+        "sessionId": "01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "model": "opencode-go/glm-5.3-flash",
+        "thinking": "high",
+        "startedAt": 1790704758879,
+        "updatedAt": 1790704798913,
+        "pendingMessages": false,
+        "controlProtocol": "v1",
+        "label": "NZU-2"
+      },
+      "version": 201,
+      "updatedAt": 1790704798915,
+      "updatedBy": {
+        "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ee51-f16f-766a-8277-5768ae6c8b00"
+      }
+    },
+    "topology/hosts/8f1444ea2338964aa13e32dcfd67e9e13a9ed2080cf875514b9d887924f6753f": {
+      "key": "topology/hosts/8f1444ea2338964aa13e32dcfd67e9e13a9ed2080cf875514b9d887924f6753f",
+      "value": {
+        "format": 1,
+        "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "rootId": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "identity": {
+          "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+          "name": "main",
+          "kind": "main",
+          "sessionId": "01a0ee51-f16f-766a-8277-5768ae6c8b00"
+        },
+        "startedAt": 1790704758880,
+        "updatedAt": 1790704798916,
+        "expiresAt": 1790704813916
+      },
+      "version": 202,
+      "updatedAt": 1790704798916,
+      "updatedBy": {
+        "id": "session:01a0ee51-f16f-766a-8277-5768ae6c8b00",
+        "name": "main",
+        "kind": "main",
+        "sessionId": "01a0ee51-f16f-766a-8277-5768ae6c8b00"
+      }
+    }
+  },
+  "highWater": 344,
+  "versions": {
+    "topology/peer-seq": 3,
+    "sessions/01a0ee50-e4fd-74da-85ec-17212bb7b530": 80,
+    "topology/participants/a61b1bf7a1345b8572ed5f7f8e5dc68f6aba5b18d504339d463394f51a6836ed": 81,
+    "topology/hosts/a61b1bf7a1345b8572ed5f7f8e5dc68f6aba5b18d504339d463394f51a6836ed": 82,
+    "sessions/01a0ee51-f16f-766a-8277-5768ae6c8b00": 200,
+    "topology/participants/8f1444ea2338964aa13e32dcfd67e9e13a9ed2080cf875514b9d887924f6753f": 201,
+    "topology/hosts/8f1444ea2338964aa13e32dcfd67e9e13a9ed2080cf875514b9d887924f6753f": 202,
+    "sessions/01a0ef24-0813-70ba-b797-29479bde3782": 310,
+    "topology/participants/0788a75e3e8480774ba0dc0a820e1ff04582e8c33a46038860da01769ecaba3a": 312,
+    "topology/hosts/0788a75e3e8480774ba0dc0a820e1ff04582e8c33a46038860da01769ecaba3a": 313
+  },
+  "tombstoneOrder": [
+    "sessions/01a0ef24-0813-70ba-b797-29479bde3782",
+    "topology/participants/0788a75e3e8480774ba0dc0a820e1ff04582e8c33a46038860da01769ecaba3a",
+    "topology/hosts/0788a75e3e8480774ba0dc0a820e1ff04582e8c33a46038860da01769ecaba3a"
+  ]
+}

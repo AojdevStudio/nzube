@@ -1,0 +1,29 @@
+# Private working context; also exclude from every package/release manifest.
+.local/
+
+# Local credentials and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.p8
+*.key
+*.mobileprovision
+*.keystore
+*.jks
+
+# Host/editor output
+.DS_Store
+Thumbs.db
+*.log
+
+# Common generated output; refine when architecture is chosen
+node_modules/
+target/
+dist/
+build/
+coverage/
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

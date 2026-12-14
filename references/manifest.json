@@ -1,0 +1,257 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-09-29",
+  "note": "Inventory only; no source is approved for redistribution. Paths refer to private copies included in this handoff ZIP, not future public repository contents.",
+  "sources": [
+    {
+      "source_id": "supplied-01",
+      "original_staged_filename": "01-Promoting-Fable-5.1.txt",
+      "path": ".local/references/models/Promoting-Fable-5.1.txt",
+      "category": "models",
+      "snapshot_sha256": "e029774b06547a107ef50de7fc1df57d5b3c96fc537049717764573d5d5aa3fc",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-02",
+      "original_staged_filename": "02-Prompting-Opus-5.5.txt",
+      "path": ".local/references/models/Prompting-Opus-5.5.txt",
+      "category": "models",
+      "snapshot_sha256": "85c8efd8e1b37fda2413d455d43e53e7f516ce3283e4a7d9eae70fd19acfbd15",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-03",
+      "original_staged_filename": "03-Model-guidance-GPT-6-Astra.txt",
+      "path": ".local/references/models/Model-guidance-GPT-6-Astra.txt",
+      "category": "models",
+      "snapshot_sha256": "8982485767fcefe9b4c588777de67683b4f56abe9c9af1121c9431eb9c305557",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-04",
+      "original_staged_filename": "04-Rust-Agent-Reference.md",
+      "path": ".local/references/languages/Rust-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "b9c2ceb6d9978c94aa4f46590447c0c686e0de0e192a00b5e45576f5b3da825c",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-05",
+      "original_staged_filename": "05-HTML-Agent-Reference.md",
+      "path": ".local/references/languages/HTML-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "79eea8baaf76f0c3167213930adf167b2108b3b2d8a0f724c5b533f2887dc229",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-06",
+      "original_staged_filename": "06-Bend-Agent-Reference.md",
+      "path": ".local/references/languages/Bend-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "fbf638074da57164594f80e7e282bd47a35b60d7bd3b209fc22234d6163b9dbf",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-07",
+      "original_staged_filename": "07-YAML-Agent-Reference.md",
+      "path": ".local/references/languages/YAML-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "3b75a30d81c23bf91c55098c82a0cd5ee1278c37e7ccb47bf7a15d967d9d6a86",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-08",
+      "original_staged_filename": "08-Markdown-Agent-Reference.md",
+      "path": ".local/references/languages/Markdown-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "77a585a7680c38dd2d34783a2ddd2a2fb84ddb439d838f0559aa07b0ebcdd101",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-09",
+      "original_staged_filename": "09-Language-Selection-Agent-References.md",
+      "path": ".local/references/languages/Language-Selection-Agent-References.md",
+      "category": "languages",
+      "snapshot_sha256": "cb653745e8a8bcf6fdc8a8464f744108c7a3a6c2cf950d058676154db2512ee3",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-10",
+      "original_staged_filename": "10-JavaScript-Agent-Reference.md",
+      "path": ".local/references/languages/JavaScript-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "5481682d609fe4d43bfab45b03b7a6a835f3e733133a83d5faaec839338df912",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-11",
+      "original_staged_filename": "11-Python-Agent-Reference.md",
+      "path": ".local/references/languages/Python-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "80aae0443a288650fb4eb99fc6a68ef39e3a8334e31de940f3375c7e594b7ccd",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-12",
+      "original_staged_filename": "12-BAML-Agent-Reference.md",
+      "path": ".local/references/languages/BAML-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "0c7309582eb9e7645189c4ba3cc7ec3c8c5b3727568b650c60c9c278dee3efa1",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-13",
+      "original_staged_filename": "13-TypeScript-Agent-Reference.md",
+      "path": ".local/references/languages/TypeScript-Agent-Reference.md",
+      "category": "languages",
+      "snapshot_sha256": "e0921eceaa6913c2e4653dcf0e51eeef2a4559c3f3e3084526f132088fff338b",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-14",
+      "original_staged_filename": "14-SKILL.md",
+      "path": ".local/references/tools/herdr/SKILL.md",
+      "category": "tools/herdr",
+      "snapshot_sha256": "a6de094072be64f22d000c7024b6cec4692c82927de9a3e6601c515835a7d877",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-15",
+      "original_staged_filename": "15-Pstack-guide.md",
+      "path": ".local/references/pstack/Pstack-guide.md",
+      "category": "pstack",
+      "snapshot_sha256": "0db8dd72e832c06638ca2f43489e8597d44dc0ea8da3b5088e4382ea26d904c5",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-16",
+      "original_staged_filename": "16-02-poteto-mode.md",
+      "path": ".local/references/pstack/02-poteto-mode.md",
+      "category": "pstack",
+      "snapshot_sha256": "379a1b2c9cd2ba54032b2b142563328d0f3d65039f067863d19b1d4c008737f5",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-17",
+      "original_staged_filename": "17-07-overnight.md",
+      "path": ".local/references/pstack/07-overnight.md",
+      "category": "pstack",
+      "snapshot_sha256": "5033d61e8b4b6fb0b2304b2132f26bf0b6aee685aa4ed53a76a73cf0ac1c3557",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-18",
+      "original_staged_filename": "18-10-recipes-and-pitfalls.md",
+      "path": ".local/references/pstack/10-recipes-and-pitfalls.md",
+      "category": "pstack",
+      "snapshot_sha256": "a4662cd98870f08c6abe117a832abe37670ee84f8ed25dcbe7e99ef4eb8e05e0",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-19",
+      "original_staged_filename": "19-08-principles.md",
+      "path": ".local/references/pstack/08-principles.md",
+      "category": "pstack",
+      "snapshot_sha256": "3ede7c9cf74d9631142aec016a01843d97c1e20469387144b70c2660d50fa96f",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-20",
+      "original_staged_filename": "20-06-verify-and-ship.md",
+      "path": ".local/references/pstack/06-verify-and-ship.md",
+      "category": "pstack",
+      "snapshot_sha256": "c93cd50c0359ce875a82b3f7d64eab102a4b0815dbbecdb8e0e5e910bd2d18e9",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-21",
+      "original_staged_filename": "21-09-make-it-yours.md",
+      "path": ".local/references/pstack/09-make-it-yours.md",
+      "category": "pstack",
+      "snapshot_sha256": "b98588a232a38ca7acebbeecb95ac771df1981aed662dcb45c96b4b66ed20ec0",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-22",
+      "original_staged_filename": "22-03-understand.md",
+      "path": ".local/references/pstack/03-understand.md",
+      "category": "pstack",
+      "snapshot_sha256": "16f3fe0f7df092a5c69dac90971ef57e63a8a9ae926eed851285c7bfddc0f3fd",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-23",
+      "original_staged_filename": "23-08-principles-2.md",
+      "path": ".local/references/pstack/08-principles-2.md",
+      "category": "pstack",
+      "snapshot_sha256": "3ede7c9cf74d9631142aec016a01843d97c1e20469387144b70c2660d50fa96f",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-24",
+      "original_staged_filename": "24-04-design.md",
+      "path": ".local/references/pstack/04-design.md",
+      "category": "pstack",
+      "snapshot_sha256": "21e820ff73c0b70682aa570a967ede446b4d7caf62e8f391d0dd733ccb74874c",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    },
+    {
+      "source_id": "supplied-25",
+      "original_staged_filename": "25-05-build-and-clean.md",
+      "path": ".local/references/pstack/05-build-and-clean.md",
+      "category": "pstack",
+      "snapshot_sha256": "6bd421b43a3cf9fec3cd201fd40ce65fd8c657264eac48b0c9a175b6afd7c252",
+      "source_version": "not independently verified",
+      "license_status": "unverified",
+      "bundle_status": "private-working-copy-only"
+    }
+  ]
+}
